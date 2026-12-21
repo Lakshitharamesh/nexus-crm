@@ -1,0 +1,18 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: nexus-crm-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: nexus_crm
+      MYSQL_ROOT_PASSWORD: nexus_root_password
+      MYSQL_USER: nexus_user
+      MYSQL_PASSWORD: nexus_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - nexus_mysql_data:/var/lib/mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+volumes:
+  nexus_mysql_data:
