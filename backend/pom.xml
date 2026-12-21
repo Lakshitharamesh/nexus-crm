@@ -50,6 +50,13 @@
             <scope>runtime</scope>
         </dependency>
 
+        <!-- PostgreSQL (for Render Free Plan deployment) -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
         <!-- Flyway for deterministic MySQL migrations -->
         <dependency>
             <groupId>org.flywaydb</groupId>
