@@ -3,8 +3,8 @@ spring:
     name: nexus-crm
   datasource:
     url: ${DB_URL:jdbc:mysql://localhost:3306/nexus_crm?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
-    username: ${DB_USER:nexus_user}
-    password: ${DB_PASSWORD:nexus_password}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:Yazhini}
     driver-class-name: com.mysql.cj.jdbc.Driver
     hikari:
       maximum-pool-size: 15
@@ -24,7 +24,7 @@ spring:
     baseline-on-migrate: true
 
 server:
-  port: ${SERVER_PORT:8080}
+  port: ${SERVER_PORT:10000}
 
 app:
   jwt:
